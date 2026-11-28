@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bot de venta informática · Blueprint técnico marca blanca</title>
+  <meta name="description" content="Guía técnica completa y marca blanca para construir desde cero un bot comercial con IA en Python, SQLite WAL, Gemini, Telegram y WhatsApp para casas de computación.">
+  <meta name="theme-color" content="#ffffff">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Navegación principal">
+    <div class="wrap site-nav__inner">
+      <a class="wordmark" href="#top">BOT INFORMATICA</a>
+      <ul class="nav-links">
+        <li><a href="#arquitectura">Arquitectura</a></li>
+        <li><a href="#fases">Fases</a></li>
+        <li><a href="#simulador">Simulador</a></li>
+        <li><a href="#defensas">Defensas</a></li>
+        <li><a href="#trampas">Trampas</a></li>
+        <li><a href="#entrega">Entrega</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-menu-btn" type="button" id="menu-open" aria-expanded="false" aria-controls="mobile-sheet">Menú</button>
+        <a class="button" href="#configurar">Crear mi blueprint</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-sheet" id="mobile-sheet" hidden role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <div class="mobile-sheet__top">
+      <span class="wordmark">BOT INFORMATICA</span>
+      <button class="nav-menu-btn" style="display:inline-flex" type="button" id="menu-close">Cerrar</button>
+    </div>
+    <ul class="mobile-sheet__links">
+      <li><a href="#arquitectura" data-sheet-link>Arquitectura</a></li>
+      <li><a href="#fases" data-sheet-link>Ocho fases</a></li>
+      <li><a href="#simulador" data-sheet-link>Simulador vivo</a></li>
+      <li><a href="#defensas" data-sheet-link>Defensas</a></li>
+      <li><a href="#trampas" data-sheet-link>Trampas reales</a></li>
+      <li><a href="#entrega" data-sheet-link>Checklist final</a></li>
+    </ul>
+    <div>
+      <a class="button" href="#configurar" data-sheet-link>Crear mi blueprint</a>
+    </div>
+  </div>
+
+  <!-- HERO: Split frame with central sticky vertical reel -->
+  <header id="top" class="hero">
+    <div class="hero-stage">
+      <div class="wrap hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-headline">
+            <span class="line"><span data-line style="--i:0">Bot de venta</span></span>
+            <span class="line"><span data-line style="--i:1">informática</span></span>
+          </h1>
+          <p class="hero-support" data-load style="--d:240ms">Plano técnico marca blanca en Python, SQLite, Gemini y WhatsApp para cotizar insumos, armar PCs compatibles y blindar tus costos.</p>
+          <div class="hero-cta-row" data-load style="--d:320ms">
+            <a class="button" href="#configurar">Crear mi blueprint</a>
+            <a class="text-link" href="#simulador">Probar el motor</a>
+          </div>
+        </div>
+
+        <div class="hero-reel-viewport" aria-label="Vistas del sistema y hardware">
+          <div class="hero-reel-track" id="hero-reel-track">
+            <figure class="hero-reel-frame">
+              <img src="assets/stage-ingest.jpg" width="1600" height="900" decoding="async" alt="Estanterías metálicas de un depósito mayorista con cajas neutras de componentes informáticos">
+              <figcaption class="hero-reel-caption">Excel mayoristas a SQLite WAL</figcaption>
+            </figure>
+
+            <figure class="hero-reel-frame">
+              <img src="assets/hero-hardware-reel.jpg" width="1600" height="900" fetchpriority="high" decoding="async" alt="Placa madre negra mate vista desde arriba con zócalo metálico de procesador, disipadores de aluminio y ranuras DDR5 sobre mesa gris">
+              <figcaption class="hero-reel-caption">Compatibilidad física en diez reglas</figcaption>
+            </figure>
+
+            <figure class="hero-reel-frame">
+              <img src="assets/be-quiet-pc-case-interior-with-gtx.jpg" width="1600" height="1200" decoding="async" alt="Interior de un gabinete de PC armado con disipador de procesador, placas gráficas y fuente modular">
+              <figcaption class="hero-reel-caption">Armador de PC y control de volatilidad</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero-right" data-load style="--d:360ms">
+          <p class="hero-side-tag">De listas Excel a WhatsApp, Telegram y Panel Flask</p>
+          <div data-ui>
+            <div class="ui-card">
+              <div class="ui-top">
+                <span class="ui-title">Arquitectura base verificada</span>
+                <span class="ui-pill ui-pill--pos">100% marca blanca</span>
+              </div>
+              <div class="ui-row">
+                <span class="ui-meta">Búsqueda exacta FTS5</span>
+                <span class="ui-num">&lt; 25 ms</span>
+              </div>
+              <div class="ui-row">
+                <span class="ui-meta">Dólar oficial en cascada</span>
+                <span class="ui-num">4 fuentes</span>
+              </div>
+              <div class="ui-row">
+                <span class="ui-meta">Aislamiento de roles Python</span>
+                <span class="ui-num">11 vs 8 tools</span>
+              </div>
+              <div class="ui-row">
+                <span class="ui-meta">Bloqueo por suba de costo</span>
+                <span class="ui-num">&gt; 10% ARS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1 (intro): Lead line over four columns -->
+    <section id="arquitectura" class="intro-section">
+      <div class="wrap">
+        <h2 class="head intro-head" data-reveal>Cuatro bases locales</h2>
+        <p class="intro-lead" data-reveal style="--stagger:1">Tu casa de computación trabaja con listas de mayoristas en Excel, dólar cambiante y revendedores. Este blueprint reemplaza planillas manuales por cuatro bases SQLite en modo WAL.</p>
+
+        <div class="intro-cols">
+          <div class="intro-col" data-reveal style="--stagger:0">
+            <p><strong>catalogo.db y FTS5.</strong> Unifica <code>Catalogo_Unificado.xlsx</code> en tablas indexadas por SKU, rubro y proveedor, quitando marcas como <code>[24hs]</code> o <code>[48hs]</code>. Calcula en caliente las cuatro listas comerciales (<code>L1 Transfer</code>, <code>L1 Tarjeta</code>, <code>L2 Directo</code>, <code>L3 Mayorista</code>) y resuelve búsquedas exactas en menos de 25 milisegundos.</p>
+          </div>
+          <div class="intro-col" data-reveal style="--stagger:1">
+            <p><strong>embeddings_catalogo.db.</strong> Carga la extensión <code>sqlite-vec</code> para combinar vectores locales de 256 dimensiones (plegado fonético rioplatense y trigramas reconstruidos en cuatro segundos sin consumir cuota API) con arquetipos neuronales de intención en <code>gemini-embedding-001</code> guardados en caché SHA-256.</p>
+          </div>
+          <div class="intro-col" data-reveal style="--stagger:2">
+            <p><strong>hardware_specs.db.</strong> Guarda fichas verificadas de nueve rubros (de procesadores a notebooks), correcciones manuales que sobreviven a cada reconstrucción y una cola aislada <code>specs_propuestas_pendientes</code>. Bajo la regla de Cero Invención, cualquier dato no publicado por el fabricante queda en <code>NULL</code>.</p>
+          </div>
+          <div class="intro-col" data-reveal style="--stagger:3">
+            <p><strong>historial_consultas.db.</strong> Registra cada consulta, padrón de revendedores, márgenes y logos propios para PDF, últimos cinco presupuestos, pedidos <code>#PED-XXX</code>, radar de bajadas o subas bruscas y solicitudes de WhatsApp. Un hilo daemon agrupa ráfagas y exporta el Excel de historial sin frenar lecturas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 (how-it-works): Pinned story + Run-in column -->
+    <section id="fases" class="section phases-section">
+      <div class="wrap">
+        <h2 class="head phases-top-head" data-reveal>Ocho fases de código</h2>
+
+        <div class="phases-layout">
+          <aside class="phases-sticky" aria-label="Mapa visual de etapas">
+            <p class="phases-count" id="phases-count">Ingesta y persistencia WAL</p>
+
+            <div class="phases-visual-stack" aria-hidden="true">
+              <img src="assets/stage-ingest.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="" class="is-on" data-stage-img="0">
+              <img src="assets/stage-specs.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="" data-stage-img="1">
+              <img src="assets/be-quiet-pc-case-interior-with-gtx.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="" data-stage-img="2">
+              <img src="assets/raspberry-pi-4-on-a-network-switch.jpg" width="1920" height="1277" loading="lazy" decoding="async" alt="" data-stage-img="3">
+            </div>
+
+            <div data-ui>
+              <div class="ui-tree" role="navigation" aria-label="Módulos del proyecto por etapa">
+                <button class="ui-tree-btn" type="button" aria-current="step" data-jump-stage="0">
+                  <span>preparar_db.py · historial_consultas.py</span>
+                  <span class="ui-meta">Datos y WAL</span>
+                </button>
+                <button class="ui-tree-btn" type="button" data-jump-stage="1">
+                  <span>hardware_specs.py · busqueda_hibrida.py</span>
+                  <span class="ui-meta">Specs y RRF</span>
+                </button>
+                <button class="ui-tree-btn" type="button" data-jump-stage="2">
+                  <span>armador_pc.py · agente_catalogo.py</span>
+                  <span class="ui-meta">Armado y roles</span>
+                </button>
+                <button class="ui-tree-btn" type="button" data-jump-stage="3">
+                  <span>bot_telegram.py · whatsapp_bridge.py · panel_admin.py</span>
+                  <span class="ui-meta">Canales y web</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <div class="phases-column">
+            <article class="phase-stage" id="etapa-datos" data-stage="0" data-reveal>
+              <img class="phase-stage__mobile-img" src="assets/stage-ingest.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Estanterías de depósito con cajas de componentes informáticos">
+              <h3>Ingesta de listas y persistencia concurrente</h3>
+              <p class="phase-runin"><strong>Ingesta y dólar en cascada.</strong> <code>preparar_db.py</code> lee las tres hojas del Excel unificado con <code>pandas</code> y respaldo en <code>openpyxl</code>, mueve en vivo las palabras excluidas (como <code>outlet</code>) y guarda un snapshot previo de costos. Para actualizar precios consulta cuatro fuentes de dólar oficial en cascada (BNA Personas, DolarApi, Bluelytics y Ámbito) y recalcula en caliente solo los artículos en USD preservando proveedores nativos en ARS.</p>
+              <p class="phase-runin"><strong>Persistencia WAL y exportación asíncrona.</strong> <code>historial_consultas.py</code> centraliza cada apertura con <code>conectar_sqlite</code> aplicando modo WAL y espera de 5000 ms. Al grabar consultas no toca el Excel dentro del lock: encola el evento para el hilo daemon <code>HistorialExcelWorker</code>, que agrupa ráfagas, escribe de forma atómica con archivo temporal más <code>os.replace</code> y rota backups diarios por siete días.</p>
+              <div class="phase-evidence">
+<pre><code>def conectar_sqlite(db_path, *, readonly=False):
+    uri = f"file:{db_path}?mode=ro" if readonly else str(db_path)
+    conn = sqlite3.connect(uri, uri=readonly, timeout=5.0)
+    conn.execute("PRAGMA busy_timeout=5000;")
+    if readonly:
+        conn.execute("PRAGMA query_only=ON;")
+    else:
+        conn.execute("PRAGMA journal_mode=WAL;")
+    return conn</code></pre>
+              </div>
+            </article>
+
+            <article class="phase-stage" id="etapa-motor" data-stage="1" data-reveal>
+              <img class="phase-stage__mobile-img" src="assets/stage-specs.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Módulo NVMe, disipador de aluminio, memorias DDR5 y procesador alineados sobre mesa gris">
+              <h3>Fichas verificadas y búsqueda híbrida</h3>
+              <p class="phase-runin"><strong>Fichas sin invención y compatibilidad.</strong> <code>hardware_specs.py</code> vincula nueve rubros de hardware por regex y número de parte y valida diez reglas determinísticas de armado. Para SKUs muy consultados sin ficha, <code>enriquecer_specs_ia.py</code> busca documentación oficial mediante DuckDuckGo HTML, extrae JSON con Gemini a temperatura cero y guarda la propuesta aislada en <code>specs_propuestas_pendientes</code> hasta aprobación manual.</p>
+              <p class="phase-runin"><strong>Fusión RRF y guardia de agotados.</strong> <code>busqueda_hibrida.py</code> combina FTS5 estricto, vectores fonéticos locales rioplatenses (<code>notbuk</code>, <code>bideo</code>, <code>risen</code>, <code>maus</code>, <code>ekotank</code>) y vectores semánticos de intención cotidiana (como Roblox o cortes de luz) mediante Reciprocal Rank Fusion (<code>k=60</code>). Si el cliente pide un modelo puntual sin stock como <code>RTX 4060</code>, devuelve cero resultados sin inventar reemplazos.</p>
+              <div class="phase-evidence">
+<pre><code># Fusión Reciprocal Rank Fusion (k=60): FTS5 + fonético + semántico
+score_rrf = sum(1.0 / (60 + rank) for rank in rankings_activos)
+if es_modelo_agotado(consulta) and stock_exacto == 0:
+    return []  # Guardia anti-alucinación: nunca sustituye stock 0</code></pre>
+              </div>
+            </article>
+
+            <article class="phase-stage" id="etapa-armador" data-stage="2" data-reveal>
+              <img class="phase-stage__mobile-img" src="assets/be-quiet-pc-case-interior-with-gtx.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Interior de un gabinete de PC con placa madre, memorias, tarjetas de video y fuente de 850W">
+              <h3>Armador de PCs, volatilidad y aislamiento</h3>
+              <p class="phase-runin"><strong>Armado guiado, logística y PDF puro.</strong> <code>armador_pc.py</code> arma equipos en nueve pasos o lenguaje natural, calcula consumo en Watts y consolida hasta tres proveedores sin recargo; a partir del cuarto mayorista suma $3.500 ARS de logística por proveedor extra. Al recotizar marca diferencias porcentuales y bloquea pedidos si la suba de costo supera el umbral configurable del 10%, mientras <code>pdf_presupuesto.py</code> emite presupuestos en PDF 1.4 puro Python con logo y cuotas.</p>
+              <p class="phase-runin"><strong>Agente multimodal y roles en código.</strong> <code>agente_catalogo.py</code> separa once herramientas de administrador (<code>AGENT_TOOLS</code>) de ocho herramientas sanitizadas para revendedores (<code>RESELLER_TOOLS</code>), ocultando proveedores, USD base y listas comerciales en Python sin depender del prompt. Procesa texto, audios e imágenes de presupuestos rivales con respaldo automático entre modelos Gemini y fallback local ante saturación.</p>
+              <div class="phase-evidence">
+<pre><code># Aislamiento estricto en Python antes de devolver al modelo o al chat
+CAMPOS_PROHIBIDOS_REVENDEDOR = (
+    "proveedor", "costo_ars_iva", "usd_base",
+    "l1_transfer", "l1_tarjeta", "l2_directo", "l3_mayorista"
+)</code></pre>
+              </div>
+            </article>
+
+            <article class="phase-stage" id="etapa-canales" data-stage="3" data-reveal>
+              <img class="phase-stage__mobile-img" src="assets/raspberry-pi-4-on-a-network-switch.jpg" width="1920" height="1277" loading="lazy" decoding="async" alt="Microservidor compacto con disipador metálico montado sobre un switch de red Gigabit con cables Ethernet">
+              <h3>Telegram, WhatsApp y panel operativo</h3>
+              <p class="phase-runin"><strong>Telegram IPv4 y puente Evolution API v2.</strong> <code>bot_telegram.py</code> fuerza IPv4 (<code>0.0.0.0</code>) en ambos clientes HTTPX para evitar desconexiones silenciosas en Windows y agrega carrito, compuerta de volatilidad, alertas y subida directa de Excel. <code>whatsapp_bridge.py</code> y <code>configurar_evolution.py</code> levantan <code>evoapicloud/evolution-api:latest</code> con Postgres 15 y Redis 7, firma HMAC, normalización argentina (<code>54911</code>), estado escribiendo y pausa anti-baneo.</p>
+              <p class="phase-runin"><strong>Panel administrativo Flask de cinco pestañas.</strong> <code>panel_admin.py</code> asegura cada ruta con HTTP Basic Auth, CSRF en tiempo constante y validación de firma ZIP al cargar catálogos. Reúne en un mismo tablero el Panel General con sincronización del dólar, aprobaciones de WhatsApp en un clic, consolidado de compras por mayorista, Radar de Cambios y la cola de aprobación de fichas técnicas.</p>
+              <div class="phase-evidence">
+<pre><code>services:
+  evolution_api:
+    image: evoapicloud/evolution-api:latest
+    ports: ["8080:8080"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    environment:
+      DATABASE_PROVIDER: postgresql
+      CACHE_REDIS_ENABLED: "true"</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 (showcase): Live demo with controls — THE LIVE THING -->
+    <section id="simulador" class="section showcase-section">
+      <div class="wrap">
+        <div class="showcase-header">
+          <h2 class="head" data-reveal>Probá el motor comercial</h2>
+          <p class="showcase-sub" data-reveal style="--stagger:1">Alterná entre administrador y revendedor, cambiá la consulta, mové el dólar o dispará una suba mayor al 10% para ver las reglas del blueprint ejecutarse en vivo.</p>
+        </div>
+
+        <div class="sim-shell" id="sim-root" data-reveal style="--stagger:1">
+          <div class="sim-stage" data-ui aria-live="polite">
+            <div>
+              <div class="ui-top">
+                <div class="sim-badges" id="sim-badges">
+                  <span class="ui-pill">ARMADOR_PC_GUIADO</span>
+                  <span class="ui-pill ui-pill--pos">10/10 reglas OK</span>
+                  <span class="ui-pill">Telegram IPv4</span>
+                </div>
+                <span class="ui-meta" id="sim-role-tag">ADMIN · 11 AGENT_TOOLS</span>
+              </div>
+
+              <div class="sim-query-box">
+                <strong id="sim-query-meta">Consulta entrante · Canal Telegram</strong>
+                <div class="sim-query-text" id="sim-query-text">“armar pc gamer con ryzen 5 y 16gb ram”</div>
+              </div>
+
+              <div style="margin-top:12px">
+                <table class="sim-table" id="sim-table">
+                  <thead id="sim-thead"></thead>
+                  <tbody id="sim-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div class="sim-totals" id="sim-totals"></div>
+              <div class="sim-alert" id="sim-alert"></div>
+              <div class="sim-stage-foot">
+                <button class="sim-reset-btn" type="button" id="sim-reset">Restablecer valores del Blueprint (TC 1570)</button>
+                <span class="ui-meta" id="sim-channel-note">Formato Markdown Telegram · respuesta local</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-controls" id="sim-controls" data-ui aria-label="Controles del simulador">
+            <div class="ctrl-row ctrl-row--stack">
+              <label class="ctrl-label" for="ctrl-scenario">Escenario de consulta</label>
+              <select class="ctrl-select" id="ctrl-scenario">
+                <option value="pc-build">Armar PC con Ryzen 5 (armador + logística)</option>
+                <option value="typo-roblox">“notbuk barato para roblox” (RRF fonético + semántico)</option>
+                <option value="oos-rtx">“RTX 4060 8GB” (guardia anti-alucinación stock 0)</option>
+                <option value="exact-sku">“MCC-CMP-00001” (FTS5 estricto en 14 ms)</option>
+              </select>
+            </div>
+
+            <div class="ctrl-row">
+              <span class="ctrl-label">Rol del usuario</span>
+              <div class="ctrl-seg" role="group" aria-label="Rol del usuario">
+                <button type="button" data-role="admin" aria-pressed="true">Admin</button>
+                <button type="button" data-role="reseller" aria-pressed="false">Revendedor</button>
+              </div>
+            </div>
+
+            <div class="ctrl-row ctrl-row--stack">
+              <div class="ctrl-head">
+                <label class="ctrl-label" for="ctrl-tc">Dólar oficial ARS</label>
+                <span class="ctrl-val" id="val-tc">$1.570</span>
+              </div>
+              <input class="ctrl-range" id="ctrl-tc" type="range" min="1400" max="1900" step="10" value="1570">
+            </div>
+
+            <div class="ctrl-row ctrl-row--stack">
+              <div class="ctrl-head">
+                <label class="ctrl-label" for="ctrl-vol">Variación de costo mayorista</label>
+                <span class="ctrl-val" id="val-vol">+4%</span>
+              </div>
+              <input class="ctrl-range" id="ctrl-vol" type="range" min="-8" max="20" step="1" value="4">
+            </div>
+
+            <div class="ctrl-row" data-advanced="true">
+              <span class="ctrl-label">Proveedores</span>
+              <div class="ctrl-seg" role="group" aria-label="Cantidad de proveedores">
+                <button type="button" data-suppliers="2" aria-pressed="false">2</button>
+                <button type="button" data-suppliers="3" aria-pressed="false">3</button>
+                <button type="button" data-suppliers="4" aria-pressed="true">4</button>
+                <button type="button" data-suppliers="5" aria-pressed="false">5</button>
+              </div>
+            </div>
+
+            <div class="ctrl-row" data-advanced="true">
+              <span class="ctrl-label">Cuotas</span>
+              <div class="ctrl-seg" role="group" aria-label="Plan de cuotas">
+                <button type="button" data-cuotas="1" aria-pressed="true">Contado</button>
+                <button type="button" data-cuotas="3" aria-pressed="false">3</button>
+                <button type="button" data-cuotas="6" aria-pressed="false">6</button>
+                <button type="button" data-cuotas="12" aria-pressed="false">12</button>
+              </div>
+            </div>
+
+            <div class="ctrl-row" data-advanced="true">
+              <span class="ctrl-label">Canal</span>
+              <div class="ctrl-seg" role="group" aria-label="Canal de mensajería">
+                <button type="button" data-channel="telegram" aria-pressed="true">Telegram</button>
+                <button type="button" data-channel="whatsapp" aria-pressed="false">WhatsApp</button>
+              </div>
+            </div>
+
+            <button class="ctrl-more-btn" type="button" id="ctrl-more-btn" aria-expanded="false">Mostrar 3 controles avanzados</button>
+          </div>
+        </div>
+
+        <p class="showcase-foot">Fórmulas de la Sección 1: L1 Transfer = Costo × 1,16; L1 Tarjeta = Costo × 1,23; L2 Directo = Costo × (1,10 / 0,95); L3 Mayorista = Costo × (1,08 / 0,95); recargos 15% / 25% / 45% en 3 / 6 / 12 cuotas; logística de $3.500 ARS por cada proveedor adicional sobre 3.</p>
+      </div>
+    </section>
+
+    <!-- Editorial hardware circuit interlude -->
+    <section class="workbench-band" aria-label="Detalle macro de circuito impreso">
+      <div class="workbench-frame">
+        <img id="circuit-parallax" src="assets/green-circuit-board-ii-2389301870.jpg" width="1920" height="1440" loading="lazy" decoding="async" alt="Vista macro a contraluz de pistas y perforaciones de una placa de circuito impreso">
+      </div>
+      <div class="wrap workbench-caption-bar">
+        <h2 data-reveal>Reglas de taller escritas en código determinístico</h2>
+        <p data-reveal style="--stagger:1">Un modelo de lenguaje ayuda a conversar, pero las validaciones físicas, el margen por lista y la privacidad de tus mayoristas se garantizan en Python.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4 (features): Staggered fragment cells (3x2 checkerboard) -->
+    <section id="defensas" class="section features-section">
+      <div class="wrap">
+        <h2 class="head features-head" data-reveal>Seis defensas en código</h2>
+
+        <div class="stagger-grid">
+          <article class="stagger-cell" data-reveal style="--stagger:0">
+            <div class="stagger-copy">
+              <h3>Dólar oficial en cuatro fuentes</h3>
+              <p>Si cae la web del BNA, el bot consulta DolarApi, Bluelytics y Ámbito en cascada. Recalcula en caliente solo los SKUs en dólares y respeta listas nativas en pesos.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-bottom">
+                <div class="ui-top">
+                  <span class="ui-title">consultar_dolar_oficial()</span>
+                  <span class="ui-pill ui-pill--pos">TC $1.570,0</span>
+                </div>
+                <div class="ui-row">
+                  <span>bna.com.ar/Personas</span>
+                  <span class="ui-pill ui-pill--pos">Activa</span>
+                </div>
+                <div class="ui-row">
+                  <span>dolarapi.com/v1/dolares/oficial</span>
+                  <span class="ui-meta">Respaldo</span>
+                </div>
+                <div class="ui-row">
+                  <span>bluelytics · mercados.ambito.com</span>
+                  <span class="ui-meta">Respaldo</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stagger-cell stagger-cell--frag-top" data-reveal style="--stagger:1">
+            <div class="stagger-copy">
+              <h3>Diez reglas físicas de armado</h3>
+              <p>Verifica socket, DDR4 frente a DDR5, memorias SO-DIMM en escritorio, procesadores sin video integrado, cooler en versiones TRAY o K, VRM, largo de GPU y fuente 80 Plus.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-top">
+                <div class="ui-top">
+                  <span class="ui-title">verificar_compatibilidad()</span>
+                  <span class="ui-meta">10 chequeos</span>
+                </div>
+                <div class="ui-row">
+                  <span>Socket AM5 + RAM DDR5</span>
+                  <span class="ui-pill ui-pill--pos">Compatible</span>
+                </div>
+                <div class="ui-row">
+                  <span>CPU serie F sin iGPU</span>
+                  <span class="ui-pill ui-pill--warn">Requiere GPU</span>
+                </div>
+                <div class="ui-row">
+                  <span>SO-DIMM en mother ATX</span>
+                  <span class="ui-pill ui-pill--neg">Bloqueado</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stagger-cell" data-reveal style="--stagger:2">
+            <div class="stagger-copy">
+              <h3>Cola IA bajo Cero Invención</h3>
+              <p>Las especificaciones extraídas con Gemini a temperatura cero jamás llegan directo al cliente: esperan en el panel con sus URLs oficiales y campos dudosos en NULL.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-bottom">
+                <div class="ui-top">
+                  <span class="ui-title">/?tab=specs · Propuesta IA</span>
+                  <span class="ui-pill ui-pill--warn" id="spec-queue-status">Pendiente</span>
+                </div>
+                <div class="ui-row">
+                  <span>Ryzen 5 8600G · Socket</span>
+                  <span class="ui-num">AM5 (amd.com)</span>
+                </div>
+                <div class="ui-row">
+                  <span>TDP sin confirmar en fuente</span>
+                  <span class="ui-num">NULL</span>
+                </div>
+                <div class="ui-row">
+                  <button class="ui-action-btn ui-action-btn--primary" type="button" id="spec-approve-btn">Aprobar ficha</button>
+                  <button class="ui-action-btn" type="button" id="spec-reject-btn">Rechazar</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stagger-cell stagger-cell--frag-top" data-reveal style="--stagger:0">
+            <div class="stagger-copy">
+              <h3>Roles separados en Python</h3>
+              <p>Nunca se confía solo en instrucciones del prompt: cada consulta de revendedor pasa por <code>_sanitizar_producto_revendedor</code> antes de llegar al modelo o al chat.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-top">
+                <div class="ui-top">
+                  <span class="ui-title">RESELLER_TOOLS (8)</span>
+                  <span class="ui-pill ui-pill--pos">Sanitizado</span>
+                </div>
+                <div class="ui-row">
+                  <span>proveedor · usd_base</span>
+                  <span class="ui-pill ui-pill--neg">Eliminado</span>
+                </div>
+                <div class="ui-row">
+                  <span>costo_ars_iva · L1 / L2 / L3</span>
+                  <span class="ui-pill ui-pill--neg">Eliminado</span>
+                </div>
+                <div class="ui-row">
+                  <span>precio_cliente · stock</span>
+                  <span class="ui-pill ui-pill--pos">Visible</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stagger-cell" data-reveal style="--stagger:1">
+            <div class="stagger-copy">
+              <h3>PDF 1.4 puro sin binarios</h3>
+              <p>Genera cotizaciones limpias en Python puro con el logo JPG o PNG de cada revendedor, su margen personalizado, modo detallado o solo total y tabla de 3, 6 y 12 cuotas.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-bottom">
+                <div class="ui-top">
+                  <span class="ui-title">pdf_presupuesto.py</span>
+                  <span class="ui-meta">PDF 1.4 puro</span>
+                </div>
+                <div class="ui-row">
+                  <span>Contado / transferencia</span>
+                  <span class="ui-num">$1.184.600</span>
+                </div>
+                <div class="ui-row">
+                  <span>3 cuotas (+15%)</span>
+                  <span class="ui-num">$454.097 / mes</span>
+                </div>
+                <div class="ui-row">
+                  <span>6 cuotas (+25%)</span>
+                  <span class="ui-num">$246.792 / mes</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="stagger-cell stagger-cell--frag-top" data-reveal style="--stagger:2">
+            <div class="stagger-copy">
+              <h3>WhatsApp y Telegram IPv4</h3>
+              <p>Evolution API v2 sobre Postgres y Redis con validación HMAC, normalización de prefijos argentinos, estado escribiendo y pausa aleatoria. Telegram forzado a IPv4.</p>
+            </div>
+            <div class="stagger-frag-slot" data-ui>
+              <div class="ui-card ui-card--flush-top">
+                <div class="ui-top">
+                  <span class="ui-title">POST /webhook/whatsapp</span>
+                  <span class="ui-pill ui-pill--pos">HMAC OK</span>
+                </div>
+                <div class="ui-row">
+                  <span>evoapicloud/evolution-api:latest</span>
+                  <span class="ui-meta">Baileys v2</span>
+                </div>
+                <div class="ui-row">
+                  <span>Teléfono 54911 → 10 dígitos</span>
+                  <span class="ui-meta">Autorizado</span>
+                </div>
+                <div class="ui-row">
+                  <span>Presence composing</span>
+                  <span class="ui-num">1,5 s</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 (list): Day tabs, banded agenda -->
+    <section id="trampas" class="section traps-section">
+      <div class="wrap">
+        <div class="traps-header">
+          <h2 class="head traps-head" data-reveal>
+            <span class="traps-head__soft">Errores de producción</span>
+            <span>que ya están resueltos</span>
+          </h2>
+          <a class="button button--ink" href="#entrega">Ver checklist final</a>
+        </div>
+
+        <div class="agenda-layout">
+          <div class="agenda-tabs" role="tablist" aria-label="Categorías técnicas del blueprint">
+            <button class="agenda-tab" type="button" role="tab" id="tab-trampas" aria-selected="true" aria-controls="panel-trampas">
+              <span class="agenda-tab__title">Trampas técnicas</span>
+              <span class="agenda-tab__meta">8 fallos reales</span>
+            </button>
+            <button class="agenda-tab" type="button" role="tab" id="tab-panel" aria-selected="false" aria-controls="panel-flask">
+              <span class="agenda-tab__title">Panel Flask</span>
+              <span class="agenda-tab__meta">5 pestañas seguras</span>
+            </button>
+            <button class="agenda-tab" type="button" role="tab" id="tab-stack" aria-selected="false" aria-controls="panel-stack">
+              <span class="agenda-tab__title">Stack y Docker</span>
+              <span class="agenda-tab__meta">Python y servicios</span>
+            </button>
+          </div>
+
+          <div class="agenda-panels">
+            <div class="agenda-panel" id="panel-trampas" role="tabpanel" aria-labelledby="tab-trampas">
+              <div class="agenda-bands">
+                <div class="agenda-band" data-reveal style="--stagger:0">
+                  <div class="agenda-band__code">SQLite RO</div>
+                  <div class="agenda-band__body">
+                    <h3>WAL en conexiones de solo lectura</h3>
+                    <p>Abrir una base aún en modo delete con solo lectura falla al activar WAL. Se inicializa primero en escritura y se protege la lectura capturando OperationalError.</p>
+                  </div>
+                  <div class="agenda-band__file">historial_consultas.py</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:1">
+                  <div class="agenda-band__code">Excel Lock</div>
+                  <div class="agenda-band__body">
+                    <h3>Bloqueos por reescritura síncrona</h3>
+                    <p>Nunca se escribe el archivo Excel dentro del lock de SQLite: un hilo daemon con cola coalescente graba en temporal y reemplaza con os.replace, tolerando Excel abierto en Windows.</p>
+                  </div>
+                  <div class="agenda-band__file">HistorialExcelWorker</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:2">
+                  <div class="agenda-band__code">Cuota 100/m</div>
+                  <div class="agenda-band__body">
+                    <h3>Límite gratuito de embeddings</h3>
+                    <p>Embeber 15.000 SKUs en cada recarga agota la API. Se resuelve con vectores fonéticos locales (cero cuota) más 26 a 40 arquetipos semánticos cacheados por SHA-256.</p>
+                  </div>
+                  <div class="agenda-band__file">busqueda_hibrida.py</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:3">
+                  <div class="agenda-band__code">Error 429</div>
+                  <div class="agenda-band__body">
+                    <h3>Google Search Grounding saturado</h3>
+                    <p>En cuentas gratuitas devuelve RESOURCE_EXHAUSTED. El extractor consulta DuckDuckGo HTML y sitios oficiales por HTTP y pasa el texto limpio a Gemini en JSON a temperatura cero.</p>
+                  </div>
+                  <div class="agenda-band__file">enriquecer_specs_ia.py</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:0">
+                  <div class="agenda-band__code">Sesión IA</div>
+                  <div class="agenda-band__body">
+                    <h3>Envenenamiento de chat en fallbacks</h3>
+                    <p>Jamás se guarda la sesión en memoria antes de recibir respuesta válida, ni se sobreescribe de forma permanente el modelo principal por uno de respaldo más lento.</p>
+                  </div>
+                  <div class="agenda-band__file">agente_catalogo.py</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:1">
+                  <div class="agenda-band__code">Win IPv6</div>
+                  <div class="agenda-band__body">
+                    <h3>Cortes de Telegram por ConnectError</h3>
+                    <p>Windows prioriza IPv6 contra la API de Telegram. Se configura transporte HTTPX en 0.0.0.0 con tres reintentos en ambos clientes y reconexión infinita al arrancar.</p>
+                  </div>
+                  <div class="agenda-band__file">bot_telegram.py</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:2">
+                  <div class="agenda-band__code">Docker WA</div>
+                  <div class="agenda-band__body">
+                    <h3>Imagen obsoleta de Evolution API</h3>
+                    <p>Imágenes antiguas fallan al descargar o autenticar. Se fija evoapicloud/evolution-api:latest con host.docker.internal apuntando hacia Flask en el puerto 5000.</p>
+                  </div>
+                  <div class="agenda-band__file">docker-compose.yml</div>
+                </div>
+
+                <div class="agenda-band" data-reveal style="--stagger:3">
+                  <div class="agenda-band__code">Cero Fugas</div>
+                  <div class="agenda-band__body">
+                    <h3>Datos sensibles y specs inventadas</h3>
+                    <p>La sanitización de costos y proveedores ocurre en Python, jamás solo por prompt. Toda especificación sin respaldo oficial del fabricante queda en NULL.</p>
+                  </div>
+                  <div class="agenda-band__file">agente + specs</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="agenda-panel" id="panel-flask" role="tabpanel" aria-labelledby="tab-panel" hidden>
+              <div class="agenda-bands">
+                <div class="agenda-band">
+                  <div class="agenda-band__code">General</div>
+                  <div class="agenda-band__body">
+                    <h3>Panel General y control de riesgo</h3>
+                    <p>KPIs operativos, tipo de cambio manual o sincronizado con dólar oficial, umbral editable de bloqueo por suba de costo, carga de Excel validando firma ZIP, revendedores y pedidos.</p>
+                  </div>
+                  <div class="agenda-band__file">/?tab=general</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">WhatsApp</div>
+                  <div class="agenda-band__body">
+                    <h3>Bandeja y padrón de WhatsApp</h3>
+                    <p>Lista números no autorizados que intentaron consultar, permite habilitarlos en un clic con mensaje automático de bienvenida y administra roles, descuentos y notas por teléfono.</p>
+                  </div>
+                  <div class="agenda-band__file">/?tab=whatsapp</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Compras</div>
+                  <div class="agenda-band__body">
+                    <h3>Compras por Mayorista</h3>
+                    <p>Consolida la mercadería confirmada de los pedidos activos agrupándola directamente por proveedor para ordenar retiros diarios y evitar fletes redundantes.</p>
+                  </div>
+                  <div class="agenda-band__file">/?tab=compras</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Radar</div>
+                  <div class="agenda-band__body">
+                    <h3>Radar de Cambios</h3>
+                    <p>Detecta subas bruscas por proveedor sobre el umbral de volatilidad, bajadas mayores al 10% con texto limpio listo para difusión y productos buscados que regresaron con stock.</p>
+                  </div>
+                  <div class="agenda-band__file">/?tab=radar</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Specs</div>
+                  <div class="agenda-band__body">
+                    <h3>Specs Pendientes y Notebooks</h3>
+                    <p>Cola aislada con enlaces clicables a las fuentes oficiales, edición en línea para aprobar o rechazar, extracción por lote o SKU, carga manual y tabla filtrable de notebooks.</p>
+                  </div>
+                  <div class="agenda-band__file">/?tab=specs</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Seguridad</div>
+                  <div class="agenda-band__body">
+                    <h3>Basic Auth, CSRF y cabeceras estrictas</h3>
+                    <p>Protege todo el panel excepto el webhook con HTTP Basic Auth, tokens CSRF comparados en tiempo constante, X-Frame-Options DENY y nosniff.</p>
+                  </div>
+                  <div class="agenda-band__file">panel_admin.py</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="agenda-panel" id="panel-stack" role="tabpanel" aria-labelledby="tab-stack" hidden>
+              <div class="agenda-bands">
+                <div class="agenda-band">
+                  <div class="agenda-band__code">IA y Chat</div>
+                  <div class="agenda-band__body">
+                    <h3>google-genai y python-telegram-bot</h3>
+                    <p>SDK oficial google-genai (gemini-3.1-flash-lite y gemini-embedding-001) junto a python-telegram-bot con cola de tareas para resúmenes diarios a las 19:00 y polling resiliente.</p>
+                  </div>
+                  <div class="agenda-band__file">requirements.txt</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Datos</div>
+                  <div class="agenda-band__body">
+                    <h3>pandas, openpyxl, numpy y sqlite-vec</h3>
+                    <p>Ingesta de catálogos de múltiples proveedores y cálculo vectorial en disco mediante sqlite-vec sin levantar bases vectoriales externas.</p>
+                  </div>
+                  <div class="agenda-band__file">Python 3.11+</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Web y PDF</div>
+                  <div class="agenda-band__body">
+                    <h3>Flask 3, Pillow y python-dotenv</h3>
+                    <p>Sirve el panel de cinco pestañas, expone el blueprint de WhatsApp y embebe logos JPG o PNG de vendedores dentro de presupuestos PDF 1.4 en Python puro.</p>
+                  </div>
+                  <div class="agenda-band__file">panel + pdf</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">WhatsApp</div>
+                  <div class="agenda-band__body">
+                    <h3>Evolution API v2 + Postgres 15 + Redis 7</h3>
+                    <p>Contenedor evoapicloud/evolution-api:latest en puerto 8080 con integración WHATSAPP-BAILEYS, persistencia con healthcheck y caché en disco.</p>
+                  </div>
+                  <div class="agenda-band__file">docker-compose.yml</div>
+                </div>
+
+                <div class="agenda-band">
+                  <div class="agenda-band__code">Arranque</div>
+                  <div class="agenda-band__body">
+                    <h3>Scripts operativos y archivo .env</h3>
+                    <p>Lanzadores listos para Windows (bot, panel, WhatsApp y extractor de specs) más Dockerfile y variables de riesgo comercial.</p>
+                  </div>
+                  <div class="agenda-band__file">.env.example</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 (proof): Large marks on tiles -->
+    <section id="entrega" class="section proof-section">
+      <div class="wrap">
+        <div class="proof-board">
+          <div class="proof-tile proof-tile--lead" data-reveal style="--stagger:0">
+            <h2 class="head">Checklist de entrega</h2>
+            <p>Ocho pruebas obligatorias de la Sección 7 antes de pasar el bot a un cliente real.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:1">
+            <span class="proof-mark">py_compile</span>
+            <p class="proof-desc">Compilación limpia sin errores de sintaxis en los doce módulos Python del proyecto.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:2">
+            <span class="proof-mark">WAL 5000</span>
+            <p class="proof-desc">Las cuatro bases SQLite reportan modo WAL y espera de cinco segundos en lectura y escritura.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:0">
+            <span class="proof-mark">0 fugas</span>
+            <p class="proof-desc">Prueba de revendedor en Telegram y WhatsApp sin costos, dólares, mayoristas ni nombres de listas.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:1">
+            <span class="proof-mark">total = 0</span>
+            <p class="proof-desc">Búsqueda híbrida probada: SKU exacto, agotado sin reemplazo, typo fonético e intención vaga.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:2">
+            <span class="proof-mark">&gt; 10%</span>
+            <p class="proof-desc">Volatilidad comprobada: +4% avisa sin frenar; +15% bloquea el pedido hasta aceptar recotización.</p>
+          </div>
+
+          <div class="proof-tile" data-reveal style="--stagger:3">
+            <span class="proof-mark">BNA ×4</span>
+            <p class="proof-desc">Dólar oficial activo con respaldo comprobado en DolarApi, Bluelytics y Ámbito.</p>
+          </div>
+
+          <div class="proof-tile proof-tile--wide" data-reveal style="--stagger:0">
+            <span class="proof-mark">HMAC WhatsApp y PDF en chat</span>
+            <p class="proof-desc">El webhook rechaza peticiones sin API key, registra números no autorizados en bandeja y responde con presupuesto PDF 1.4 puro Python al comando PDF.</p>
+          </div>
+
+          <div class="proof-tile proof-tile--wide" data-reveal style="--stagger:1">
+            <span class="proof-mark">Cola de specs aislada y backups de 7 días</span>
+            <p class="proof-desc">Ninguna ficha extraída por IA llega al bot antes de aprobarla en el panel web, y las cuatro bases rotan copias atómicas cada jornada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 (cta): A sentence with a blank -->
+    <section id="configurar" class="section cta-section">
+      <div class="wrap">
+        <h2 class="head cta-head" data-reveal>Personalizá tu blueprint</h2>
+
+        <form class="blank-form" id="blueprint-form" data-reveal style="--stagger:1">
+          <span>Bot para</span>
+          <input class="blank-input" id="client-name" name="client" type="text" value="MiCasaComputacion" placeholder="TuEmpresaPC" aria-label="Nombre de tu casa de computación" autocomplete="off">
+          <button class="blank-submit" type="submit">Generar</button>
+        </form>
+
+        <p class="cta-note">Escribí el nombre de tu casa de computación para derivar el prefijo SKU, la instancia de WhatsApp y el prompt exacto para construir las ocho fases con tu agente de código.</p>
+
+        <div class="cta-output" data-reveal style="--stagger:2">
+          <div class="cta-output__code">
+            <span class="small" style="color:#d8d8d8">Prompt y parámetros de Sección 1 listos para pegar</span>
+            <pre><code id="generated-prompt"></code></pre>
+          </div>
+
+          <div class="cta-output__actions">
+            <dl class="cta-param-list" id="generated-params"></dl>
+
+            <div>
+              <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+              <div class="cta-btn-stack">
+                <button class="button" type="button" id="copy-prompt-btn">Copiar prompt y tabla</button>
+                <a class="button button--ink" href="BLUEPRINT_CREAR_BOT_INFORMATICA.md" download="BLUEPRINT_CREAR_BOT_INFORMATICA.md">Descargar blueprint (.md)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 8 (footer): A footer of tiles -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-board">
+        <div class="footer-tile footer-tile--statement">
+          <p class="footer-lead">Especificación técnica autocontenida y marca blanca para ventas de insumos informáticos.</p>
+          <p class="small muted credits">Fotos de archivo: <a href="https://commons.wikimedia.org/wiki/File:Be_Quiet_PC_Case_Interior_with_GTX_3060_and_P40.jpg">“Be Quiet PC Case Interior with GTX 3060 and P40”</a> por Tim Sheerman-Chase (<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_on_a_network_switch.jpg">“Raspberry Pi 4 on a network switch”</a> por RAIL P (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>) y <a href="https://commons.wikimedia.org/wiki/File:Green_circuit_board_II_(2389301870).jpg">“Green circuit board II”</a> por Peter Shanks (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>), vía Wikimedia Commons. Resto generadas para esta guía.</p>
+        </div>
+
+        <div class="footer-tile footer-tile--nav">
+          <span class="small muted">Secciones</span>
+          <ul class="footer-nav-list">
+            <li><a href="#arquitectura">Cuatro bases locales</a></li>
+            <li><a href="#fases">Ocho fases de código</a></li>
+            <li><a href="#simulador">Simulador comercial</a></li>
+            <li><a href="#defensas">Seis defensas</a></li>
+            <li><a href="#trampas">Trampas resueltas</a></li>
+            <li><a href="#entrega">Checklist de entrega</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-tile footer-tile--meta">
+          <span class="small muted">Arquitectura</span>
+          <div class="footer-meta-list">
+            <strong>Python 3.11+</strong>
+            <span>4 bases SQLite WAL</span>
+            <span>12 módulos .py</span>
+            <span>Evolution API v2</span>
+          </div>
+        </div>
+
+        <div class="footer-tile footer-tile--source">
+          <span class="small muted">Documento maestro</span>
+          <a class="footer-source-link" href="BLUEPRINT_CREAR_BOT_INFORMATICA.md" download="BLUEPRINT_CREAR_BOT_INFORMATICA.md">BLUEPRINT_CREAR_BOT_INFORMATICA.md</a>
+        </div>
+
+        <div class="footer-tile footer-tile--wordmark">
+          <span class="footer-bigmark">BOT INFORMATICA</span>
+        </div>
+
+        <a class="footer-tile footer-tile--cta" href="BLUEPRINT_CREAR_BOT_INFORMATICA.md" download="BLUEPRINT_CREAR_BOT_INFORMATICA.md">
+          <span>Descargar el blueprint</span>
+          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M12 36L36 12M16 12H36V32" stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
